@@ -1,5 +1,7 @@
 #!/bin/bash
 
+echo "Modificare 1"
+
 verifica_ip() {
     local host="$1"
     local ip="$2"
